@@ -1,0 +1,397 @@
+/* Reset & base */
+* {
+  margin: 0; padding: 0; box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+  background: #0d1b2a; /* dark navy */
+  color: #e0e0e0;
+  overflow-x: hidden;
+}
+
+a {
+  color: #62dafb;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #21a1f1;
+}
+
+/* Container for content */
+.container {
+  max-width: 900px;
+  margin: 120px auto 60px auto;
+  padding: 0 20px;
+  z-index: 10;
+  position: relative;
+}
+
+/* Navigation */
+.main-nav {
+  position: fixed;
+  top: 0; left: 0; width: 100%;
+  background: rgba(13, 27, 42, 0.85);
+  backdrop-filter: blur(8px);
+  z-index: 20;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+.main-nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+.main-nav ul li {
+  margin: 15px 25px;
+}
+
+.main-nav a {
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 6px 10px;
+  border-radius: 5px;
+  color: #a8b2d1;
+  user-select: none;
+}
+
+.main-nav a:hover,
+.main-nav a.nav-link.active {
+  color: #62dafb;
+  background-color: rgba(98, 218, 251, 0.1);
+}
+
+/* Sections */
+section h1,
+section h2,
+section h3 {
+  margin-bottom: 15px;
+  font-weight: 700;
+  color: #61dafb;
+}
+
+/* Home Landing Section */
+#landing h1 {
+  font-size: 3rem;
+  margin-bottom: 12px;
+}
+
+#landing h1 span {
+  color: #21a1f1;
+}
+
+#landing p {
+  font-size: 1.3rem;
+  font-weight: 400;
+  margin-bottom: 18px;
+  color: #cbd5e1;
+}
+
+.social-icons a {
+  font-size: 1.8rem;
+  margin-right: 20px;
+  color: #a8b2d1;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #62dafb;
+}
+
+/* Fade-in animations */
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 1.2s forwards;
+}
+
+.fade-in.delay1 {
+  animation-delay: 0.5s;
+}
+
+.fade-in.delay2 {
+  animation-delay: 1s;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+/* Cards & content styling */
+.card, .project-card, .credential-card {
+  background: rgba(98, 218, 251, 0.1);
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(98, 218, 251, 0.25);
+}
+
+.project-card h3,
+.card h3 {
+  margin-bottom: 8px;
+  color: #21a1f1;
+}
+
+.project-card p {
+  margin-bottom: 12px;
+}
+
+.btn-github,
+.btn-resume,
+.badge-link {
+  display: inline-flex;
+  align-items: center;
+  background: #21a1f1;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn-github i,
+.btn-resume i {
+  margin-right: 8px;
+  font-size: 1.2rem;
+}
+
+.btn-github:hover,
+.btn-resume:hover,
+.badge-link:hover {
+  background: #62dafb;
+}
+
+.badge-img {
+  max-width: 150px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+/* Skills grid */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.skills-grid > div {
+  background: rgba(98, 218, 251, 0.15);
+  padding: 15px;
+  border-radius: 8px;
+  font-weight: 600;
+  color: #cbd5e1;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(98, 218, 251, 0.2);
+}
+
+/* Contact */
+#contact p {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+/* Canvas for stars */
+#stars {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  display: block;
+  background: #0d1b2a;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  #landing h1 {
+    font-size: 2.2rem;
+  }
+  
+  .main-nav ul li {
+    margin: 12px 15px;
+  }
+  
+  .main-nav a {
+    font-size: 0.9rem;
+  }
+}
+/* Responsive Design for Mobile and Tablets */
+@media (max-width: 900px) {
+  .container {
+    margin: 100px 20px 60px 20px;
+    padding: 0 10px;
+  }
+
+  #landing h1 {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  #landing p {
+    font-size: 1rem;
+    text-align: center;
+  }
+
+  .social-icons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .main-nav ul {
+    flex-wrap: wrap;
+    padding: 10px;
+  }
+
+  .main-nav ul li {
+    margin: 8px 10px;
+  }
+
+  .main-nav a {
+    font-size: 0.9rem;
+    padding: 5px 8px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+  }
+
+  .btn-github,
+  .btn-resume {
+    font-size: 0.9rem;
+    padding: 8px 10px;
+    justify-content: center;
+    flex-direction: row;
+    gap: 8px;
+  }
+
+  .project-card, .card, .credential-card {
+    padding: 16px;
+  }
+
+  .badge-img {
+    width: 100px;
+    height: auto;
+  }
+}
+
+@media (max-width: 500px) {
+  #landing h1 {
+    font-size: 1.8rem;
+  }
+
+  #landing p {
+    font-size: 0.95rem;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .main-nav ul li {
+    margin: 6px 0;
+  }
+}
+.main-nav {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  background: rgba(15, 15, 30, 0.75); /* semi-transparent dark */
+  backdrop-filter: blur(10px); /* blur effect */
+  -webkit-backdrop-filter: blur(10px); /* for Safari */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+  transition: background 0.3s ease-in-out;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 12px 20px;
+  margin: 0;
+}
+
+.main-nav li {
+  margin: 10px 15px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav .active {
+  color: #00c8ff;
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+#landing,
+section {
+  margin-top: 80px; /* Push content below the fixed nav */
+}
+/* --- Responsive Nav Toggle --- */
+.menu-toggle {
+  display: none;
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: rgba(15, 15, 30, 0.75);
+  padding: 10px 12px;
+  border-radius: 6px;
+  z-index: 1100;
+  cursor: pointer;
+  color: white;
+  font-size: 1.3rem;
+}
+
+/* Hide nav by default on mobile */
+@media (max-width: 768px) {
+  .main-nav {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(10, 10, 20, 0.95);
+    backdrop-filter: blur(12px);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    justify-content: center;
+  }
+
+  .main-nav.show {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    padding: 0;
+  }
+
+  .main-nav li {
+    margin: 16px 0;
+  }
+}
